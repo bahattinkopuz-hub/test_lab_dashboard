@@ -1,0 +1,138 @@
+{
+  "data_dir": "data",
+  "data_policy": "Saturday/Sunday candles are excluded for non-crypto symbols before indicators; crypto candles are retained; non-crypto entries whose execution time falls on Saturday/Sunday are skipped. A bar that closes on Saturday/Sunday is also excluded.",
+  "exit_strategy": "average_strategy_exit_v2",
+  "open_strategy": "avarage_strategy_open_v2",
+  "requested_period_tr": {
+    "end": "2026-12-06T23:59:59",
+    "start": "2026-09-01"
+  },
+  "run_name": "2026-12-07_averagetrade_openv2_exitv2_30m_ALL_20260901_20261206_test1",
+  "runner": "ALGO_TRADE/TEST_LAB/run_backtest.py",
+  "strategy_bundle": "average_v2",
+  "strategy_bundle_version": "2.0.0",
+  "strategy_name": "averagetrade_openv2_exitv2",
+  "symbols": [
+    {
+      "average_r": 0.3023,
+      "closed_trades": 89,
+      "losses": 57,
+      "net_pips": 321.93,
+      "open_position_at_end": null,
+      "profit_factor": 1.5654,
+      "symbol": "XAUUSD",
+      "timeframe": "30m",
+      "wins": 32
+    },
+    {
+      "average_r": 0.0909,
+      "closed_trades": 94,
+      "losses": 68,
+      "net_pips": 44.99,
+      "open_position_at_end": null,
+      "profit_factor": 1.091,
+      "symbol": "EURUSD",
+      "timeframe": "30m",
+      "wins": 26
+    },
+    {
+      "average_r": -0.0533,
+      "closed_trades": 134,
+      "losses": 99,
+      "net_pips": -151.19,
+      "open_position_at_end": {
+        "bars_held": 4,
+        "entry_price": 160.938,
+        "opened_at": "2026-12-03T08:30:00",
+        "side": "BUY",
+        "stop_price": 160.82489610888484,
+        "unrealized_pips": 1.2000000000000455
+      },
+      "profit_factor": 0.8848,
+      "symbol": "USDJPY",
+      "timeframe": "30m",
+      "wins": 35
+    },
+    {
+      "average_r": 0.0054,
+      "closed_trades": 71,
+      "losses": 54,
+      "net_pips": 244.4,
+      "open_position_at_end": null,
+      "profit_factor": 1.1031,
+      "symbol": "GER40",
+      "timeframe": "30m",
+      "wins": 17
+    },
+    {
+      "average_r": -0.0182,
+      "closed_trades": 77,
+      "losses": 55,
+      "net_pips": -53.69,
+      "open_position_at_end": null,
+      "profit_factor": 0.987,
+      "symbol": "US30",
+      "timeframe": "30m",
+      "wins": 22
+    },
+    {
+      "average_r": 0.1334,
+      "closed_trades": 94,
+      "losses": 66,
+      "net_pips": 74.12,
+      "open_position_at_end": null,
+      "profit_factor": 1.1623,
+      "symbol": "USDCHF",
+      "timeframe": "30m",
+      "wins": 28
+    },
+    {
+      "average_r": 0.2295,
+      "closed_trades": 97,
+      "losses": 63,
+      "net_pips": 147.06,
+      "open_position_at_end": {
+        "bars_held": 10,
+        "entry_price": 1.42511,
+        "opened_at": "2026-12-03T05:30:00",
+        "side": "BUY",
+        "stop_price": 1.4242717441285804,
+        "unrealized_pips": 12.499999999999734
+      },
+      "profit_factor": 1.319,
+      "symbol": "USDCAD",
+      "timeframe": "30m",
+      "wins": 34
+    },
+    {
+      "average_r": -0.1766,
+      "closed_trades": 106,
+      "losses": 83,
+      "net_pips": -4480.86,
+      "open_position_at_end": null,
+      "profit_factor": 0.8193,
+      "symbol": "BTCUSD",
+      "timeframe": "30m",
+      "wins": 23
+    },
+    {
+      "average_r": -0.203,
+      "closed_trades": 116,
+      "losses": 89,
+      "net_pips": -352.32,
+      "open_position_at_end": null,
+      "profit_factor": 0.679,
+      "symbol": "ETHUSD",
+      "timeframe": "30m",
+      "wins": 27
+    }
+  ],
+  "test_index": 1,
+  "timeframe": "30m",
+  "trade_window_tr": {
+    "end": null,
+    "forced_exit_bar": null,
+    "source": "live VPS engine; no time-based exit",
+    "start": null
+  }
+}

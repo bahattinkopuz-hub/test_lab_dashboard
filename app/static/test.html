@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="dark" /><title>S53 TEST LAB</title>
+    <link rel="stylesheet" href="/dashboard/assets/styles.css?v=20261205-run-layout1" />
+  </head>
+  <body class="test-theme">
+    <div class="ambient ambient-a"></div><div class="ambient ambient-b"></div>
+    <main class="shell">
+      <header class="topbar"><div><div class="eyebrow"><span class="brand-mark">S53</span> TEST LAB</div><h1>Backtest işlem laboratuvarı</h1></div>
+        <div class="top-actions"><a class="refresh-button" href="/dashboard">Canlı dashboard</a><button type="button" class="refresh-button" id="reload">Testleri yenile</button></div>
+      </header>
+      <section class="section"><div class="panel test-selector"><div class="panel-heading"><div><span class="section-kicker">ÇALIŞMA SEÇİMİ</span><h2>Kaydedilmiş testler</h2></div><span class="tag subtle" id="runCount">—</span></div><div class="history-controls run-controls"><label for="runSymbolSelect">Parite<select id="runSymbolSelect" aria-label="Parite filtresi"><option value="all">Hepsi</option></select></label><label for="runSelect">Test çalışması<select id="runSelect" aria-label="Backtest seç"></select></label></div></div></section>
+      <section class="hero-grid" id="metrics"></section>
+      <section class="section"><div class="section-heading"><div><span class="section-kicker">SEMBOL SONUÇLARI</span><h2>Özet sonuçlar</h2></div><div class="filter-group" id="tradeFilters"><button class="filter active" data-filter="all">Tümü</button><button class="filter" data-filter="wins">Kazanan</button><button class="filter" data-filter="losses">Kaybeden</button></div></div>
+        <div class="table-panel"><div class="table-scroll"><table class="data-table"><thead><tr><th>Sembol</th><th>İşlem</th><th>Kazanan</th><th>Kaybeden</th><th>Net pip / puan</th><th>Net R</th><th>PF</th><th>Durum</th></tr></thead><tbody id="symbolBody"></tbody></table></div></div>
+      </section>
+      <section class="section"><div class="section-heading"><div><span class="section-kicker">POZİSYON KAYITLARI</span><h2>Açılan ve kapanan işlemler</h2></div><div class="history-controls"><select id="symbolSelect"><option value="all">Tüm semboller</option></select><select id="reasonSelect"><option value="all">Tüm kapanma nedenleri</option></select></div></div>
+        <div class="table-panel"><div class="table-scroll history-scroll"><table class="data-table sortable-table" id="tradeTable"><thead><tr><th data-sort-key="symbol" aria-sort="none"><button type="button" class="sort-button" data-sort-key="symbol">Sembol <span class="sort-indicator" aria-hidden="true">↕</span></button></th><th data-sort-key="side" aria-sort="none"><button type="button" class="sort-button" data-sort-key="side">Yön <span class="sort-indicator" aria-hidden="true">↕</span></button></th><th data-sort-key="opened_at" aria-sort="descending"><button type="button" class="sort-button active" data-sort-key="opened_at">Açılış <span class="sort-indicator" aria-hidden="true">▼</span></button></th><th data-sort-key="entry_price" aria-sort="none"><button type="button" class="sort-button" data-sort-key="entry_price">Giriş <span class="sort-indicator" aria-hidden="true">↕</span></button></th><th data-sort-key="exit_price" aria-sort="none"><button type="button" class="sort-button" data-sort-key="exit_price">Çıkış <span class="sort-indicator" aria-hidden="true">↕</span></button></th><th data-sort-key="exit_reason" aria-sort="none"><button type="button" class="sort-button" data-sort-key="exit_reason">Kapanma nedeni <span class="sort-indicator" aria-hidden="true">↕</span></button></th><th data-sort-key="pip_result" aria-sort="none"><button type="button" class="sort-button" data-sort-key="pip_result">Sonuç (pip) <span class="sort-indicator" aria-hidden="true">↕</span></button></th><th data-sort-key="r_result" aria-sort="none"><button type="button" class="sort-button" data-sort-key="r_result">R <span class="sort-indicator" aria-hidden="true">↕</span></button></th><th data-sort-key="duration" aria-sort="none"><button type="button" class="sort-button" data-sort-key="duration">Süre <span class="sort-indicator" aria-hidden="true">↕</span></button></th><th data-sort-key="closed_at" aria-sort="none"><button type="button" class="sort-button" data-sort-key="closed_at">Kapanış tarihi <span class="sort-indicator" aria-hidden="true">↕</span></button></th></tr></thead><tbody id="tradeBody"></tbody></table></div><div class="history-totals" id="tradeTotals"></div></div>
+      </section>
+      <footer><div><span class="footer-dot"></span> Salt-okunur TEST LAB · Canlı sisteme bağlı değildir</div><div id="footerMeta">—</div></footer>
+    </main>
+    <script src="/dashboard/assets/test.js?v=20261205-symbol-filter1" defer></script>
+  </body>
+</html>

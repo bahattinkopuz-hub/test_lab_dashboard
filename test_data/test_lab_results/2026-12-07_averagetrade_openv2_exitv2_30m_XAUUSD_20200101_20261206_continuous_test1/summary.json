@@ -1,0 +1,36 @@
+{
+  "data_dir": "data",
+  "data_policy": "Saturday/Sunday candles are excluded for non-crypto symbols before indicators; crypto candles are retained; non-crypto entries whose execution time falls on Saturday/Sunday are skipped. A bar that closes on Saturday/Sunday is also excluded.",
+  "exit_strategy": "average_strategy_exit_v2",
+  "open_strategy": "avarage_strategy_open_v2",
+  "requested_period_tr": {
+    "end": "2026-12-06T23:59:59",
+    "start": "2020-01-01"
+  },
+  "run_name": "2026-12-07_averagetrade_openv2_exitv2_30m_XAUUSD_20200101_20261206_continuous_test1",
+  "runner": "ALGO_TRADE/TEST_LAB/run_backtest.py",
+  "strategy_bundle": "average_v2",
+  "strategy_bundle_version": "2.0.0",
+  "strategy_name": "averagetrade_openv2_exitv2",
+  "symbols": [
+    {
+      "average_r": 0.0307,
+      "closed_trades": 2390,
+      "losses": 1748,
+      "net_pips": 647.75,
+      "open_position_at_end": null,
+      "profit_factor": 1.0746,
+      "symbol": "XAUUSD",
+      "timeframe": "30m",
+      "wins": 642
+    }
+  ],
+  "test_index": 1,
+  "timeframe": "30m",
+  "trade_window_tr": {
+    "end": null,
+    "forced_exit_bar": null,
+    "source": "live VPS engine; no time-based exit",
+    "start": null
+  }
+}

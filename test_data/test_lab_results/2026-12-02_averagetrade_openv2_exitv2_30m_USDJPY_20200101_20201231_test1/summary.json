@@ -1,0 +1,63 @@
+{
+  "actual_data_period_tr": {
+    "available_candles": 11444,
+    "first_available_candle_start": "2020-01-29T06:00:00",
+    "last_available_candle_start": "2020-12-31T23:30:00"
+  },
+  "cost_assumptions": {
+    "slippage": 0,
+    "spread": 0
+  },
+  "data_dir": "data",
+  "data_policy": "Saturday/Sunday candles are excluded for non-crypto symbols before indicators; crypto candles are retained; non-crypto entries whose execution time falls on Saturday/Sunday are skipped. A bar that closes on Saturday/Sunday is also excluded.",
+  "data_source": "Twelve Data time_series",
+  "entry_rules": {
+    "directional_body_minimum": "0.55x 30m ATR20",
+    "execution": "signal candle close",
+    "signal": "30m close crossing 30m OHLC4-SMA50",
+    "signal_candle_range_maximum": "2.0x 30m ATR20"
+  },
+  "exit_rules": {
+    "breakeven": "disabled",
+    "forced_time_exit": "disabled",
+    "initial_stop": "fixed 1.0x entry 30m ATR20",
+    "partial_close": "disabled",
+    "sma50_invalidation": "disabled",
+    "stop_check": "each completed 30m candle; high/low touch triggers stop; stop has priority over trend exit",
+    "trailing_stop": "disabled",
+    "trend_exit": "completed 30m SMA5/SMA13 reverse crossover"
+  },
+  "exit_strategy": "average_strategy_exit_v2",
+  "open_strategy": "avarage_strategy_open_v2",
+  "profile": "ALGO_TRADE/TEST_LAB/profiles/no-sma50-invalidation-v1.json",
+  "requested_period_tr": {
+    "end": "2020-12-31 23:30:00",
+    "start": "2020-01-01 00:00:00"
+  },
+  "run_name": "2026-12-02_averagetrade_openv2_exitv2_30m_USDJPY_20200101_20201231_test1",
+  "runner": "ALGO_TRADE/TEST_LAB/run_backtest.py",
+  "stored_timezone": "Europe/Istanbul naive (UTC+3)",
+  "strategy_name": "averagetrade_openv2_exitv2",
+  "symbols": [
+    {
+      "average_r": -0.0829,
+      "closed_trades": 363,
+      "losses": 270,
+      "net_pips": -268.64,
+      "open_position_at_end": null,
+      "profit_factor": 0.8759,
+      "symbol": "USDJPY",
+      "timeframe": "30m",
+      "wins": 92
+    }
+  ],
+  "test_index": 1,
+  "timeframe": "30m",
+  "trade_window_tr": {
+    "end": "2020-12-31 23:30:00",
+    "forced_exit_bar": null,
+    "source": "TEST_LAB 30m simulation; same-timeframe hard stop; no forced time exit",
+    "start": "2020-01-01 00:00:00"
+  },
+  "weekend_filter_applied": true
+}
