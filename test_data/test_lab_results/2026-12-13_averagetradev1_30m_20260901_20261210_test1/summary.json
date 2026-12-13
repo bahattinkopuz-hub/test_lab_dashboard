@@ -1,0 +1,36 @@
+{
+  "data_dir": "data",
+  "data_policy": "Every candle present in the supplied parquet is valid input for indicators, entries, and exits. No Saturday/Sunday or symbol-based weekend filter is applied.",
+  "exit_strategy": "average_strategy_exit_v2",
+  "open_strategy": "avarage_strategy_open_v2",
+  "requested_period_tr": {
+    "end": "2026-12-10",
+    "start": "2026-09-01"
+  },
+  "run_name": "2026-12-13_averagetradev1_30m_20260901_20261210_test1",
+  "runner": "ALGO_TRADE/TEST_LAB/run_backtest.py",
+  "strategy_bundle": "average_v2",
+  "strategy_bundle_version": "2.0.0",
+  "strategy_name": "averagetradev1",
+  "symbols": [
+    {
+      "average_r": -0.0947,
+      "closed_trades": 129,
+      "losses": 97,
+      "net_pips": -143.95,
+      "open_position_at_end": null,
+      "profit_factor": 0.7953,
+      "symbol": "EURUSD",
+      "timeframe": "30m",
+      "wins": 32
+    }
+  ],
+  "test_index": 1,
+  "timeframe": "30m",
+  "trade_window_tr": {
+    "end": null,
+    "forced_exit_bar": null,
+    "source": "live VPS engine; no time-based exit",
+    "start": null
+  }
+}
