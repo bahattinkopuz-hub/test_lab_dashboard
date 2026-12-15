@@ -1,0 +1,36 @@
+{
+  "data_dir": "data",
+  "data_policy": "Every candle present in the supplied parquet is valid input for indicators, entries, and exits. No Saturday/Sunday or symbol-based weekend filter is applied.",
+  "exit_strategy": "zigana_tunnel_close_v1",
+  "open_strategy": "zigana_tunnel_open_v1",
+  "requested_period_tr": {
+    "end": "2026-12-15",
+    "start": "2026-01-01"
+  },
+  "run_name": "2026-12-15_zigana_tunnel_v1_30m_ETHUSD_20260101_20261215_test1",
+  "runner": "ALGO_TRADE/TEST_LAB/run_backtest.py",
+  "strategy_bundle": "zigana_tunnel_v1",
+  "strategy_bundle_version": "1.0.0",
+  "strategy_name": "zigana_tunnel_v1",
+  "symbols": [
+    {
+      "average_r": 0.0939,
+      "closed_trades": 276,
+      "losses": 154,
+      "net_pips": 482.44,
+      "open_position_at_end": null,
+      "profit_factor": 1.2066,
+      "symbol": "ETHUSD",
+      "timeframe": "30m",
+      "wins": 122
+    }
+  ],
+  "test_index": 1,
+  "timeframe": "30m",
+  "trade_window_tr": {
+    "end": null,
+    "forced_exit_bar": null,
+    "source": "live VPS engine; no time-based exit",
+    "start": null
+  }
+}
