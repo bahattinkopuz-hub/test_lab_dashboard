@@ -6,6 +6,7 @@ from collections import defaultdict
 from pathlib import Path
 import json
 import math
+import re
 from typing import Any
 
 
@@ -143,11 +144,13 @@ class TestLabStore:
         relative = str(summary_path.relative_to(self.roots[source]))
         run_id = f"{source}:{relative}"
         label = str(summary_path.parent.relative_to(self.roots[source])) + (f" · {variant}" if variant else "")
+        date_match = re.match(r"^(\d{4}-\d{2}-\d{2})", relative)
         return {
             "id": run_id,
             "source": source,
             "path": relative,
             "label": label,
+            "run_date": date_match.group(1) if date_match else None,
             "symbols": sorted(symbols),
             "summary": summary,
             "metrics": self._summary_metrics(summary, trades),
