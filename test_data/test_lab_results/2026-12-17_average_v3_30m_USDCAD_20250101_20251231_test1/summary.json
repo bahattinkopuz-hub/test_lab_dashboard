@@ -1,0 +1,43 @@
+{
+  "data_dir": "data",
+  "data_policy": "Every candle present in the supplied parquet is valid input for indicators, entries, and exits. No Saturday/Sunday or symbol-based weekend filter is applied.",
+  "exit_strategy": "average_strategy_exit_v3",
+  "open_strategy": "avarage_strategy_open_v3",
+  "requested_period_tr": {
+    "end": "2025-12-31",
+    "start": "2025-01-01"
+  },
+  "run_name": "2026-12-17_average_v3_30m_USDCAD_20250101_20251231_test1",
+  "runner": "ALGO_TRADE/TEST_LAB/run_backtest.py",
+  "strategy_bundle": "average_v3",
+  "strategy_bundle_version": "3.0.0",
+  "strategy_name": "average_v3",
+  "symbols": [
+    {
+      "average_r": -0.1837,
+      "closed_trades": 351,
+      "losses": 253,
+      "net_pips": -406.8,
+      "open_position_at_end": {
+        "bars_held": 5,
+        "entry_price": 1.36916,
+        "opened_at": "2025-12-30T22:00:00",
+        "side": "BUY",
+        "stop_price": 1.3683900124869688,
+        "unrealized_pips": 7.300000000001194
+      },
+      "profit_factor": 0.8235,
+      "symbol": "USDCAD",
+      "timeframe": "30m",
+      "wins": 59
+    }
+  ],
+  "test_index": 1,
+  "timeframe": "30m",
+  "trade_window_tr": {
+    "end": null,
+    "forced_exit_bar": null,
+    "source": "live VPS engine; no time-based exit",
+    "start": null
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "data_dir": "data",
+  "data_policy": "Every candle present in the supplied parquet is valid input for indicators, entries, and exits. No Saturday/Sunday or symbol-based weekend filter is applied.",
+  "exit_strategy": "average_strategy_exit_v3",
+  "open_strategy": "avarage_strategy_open_v3",
+  "requested_period_tr": {
+    "end": "2023-12-31",
+    "start": "2023-01-01"
+  },
+  "run_name": "2026-12-17_average_v3_30m_USDJPY_20230101_20231231_test1",
+  "runner": "ALGO_TRADE/TEST_LAB/run_backtest.py",
+  "strategy_bundle": "average_v3",
+  "strategy_bundle_version": "3.0.0",
+  "strategy_name": "average_v3",
+  "symbols": [
+    {
+      "average_r": -0.029,
+      "closed_trades": 310,
+      "losses": 222,
+      "net_pips": 17.58,
+      "open_position_at_end": {
+        "bars_held": 9,
+        "entry_price": 141.38,
+        "opened_at": "2023-12-29T18:30:00",
+        "side": "SELL",
+        "stop_price": 141.56497672356113,
+        "unrealized_pips": 35.500600000000304
+      },
+      "profit_factor": 1.0051,
+      "symbol": "USDJPY",
+      "timeframe": "30m",
+      "wins": 61
+    }
+  ],
+  "test_index": 1,
+  "timeframe": "30m",
+  "trade_window_tr": {
+    "end": null,
+    "forced_exit_bar": null,
+    "source": "live VPS engine; no time-based exit",
+    "start": null
+  }
+}

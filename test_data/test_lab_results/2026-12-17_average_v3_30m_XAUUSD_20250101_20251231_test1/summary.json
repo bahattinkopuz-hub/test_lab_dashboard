@@ -1,0 +1,43 @@
+{
+  "data_dir": "data",
+  "data_policy": "Every candle present in the supplied parquet is valid input for indicators, entries, and exits. No Saturday/Sunday or symbol-based weekend filter is applied.",
+  "exit_strategy": "average_strategy_exit_v3",
+  "open_strategy": "avarage_strategy_open_v3",
+  "requested_period_tr": {
+    "end": "2025-12-31",
+    "start": "2025-01-01"
+  },
+  "run_name": "2026-12-17_average_v3_30m_XAUUSD_20250101_20251231_test1",
+  "runner": "ALGO_TRADE/TEST_LAB/run_backtest.py",
+  "strategy_bundle": "average_v3",
+  "strategy_bundle_version": "3.0.0",
+  "strategy_name": "average_v3",
+  "symbols": [
+    {
+      "average_r": -0.0694,
+      "closed_trades": 382,
+      "losses": 281,
+      "net_pips": -184.03,
+      "open_position_at_end": {
+        "bars_held": 3,
+        "entry_price": 4346.71282,
+        "opened_at": "2025-12-30T23:00:00",
+        "side": "SELL",
+        "stop_price": 4360.09778317188,
+        "unrealized_pips": -0.11390000000028522
+      },
+      "profit_factor": 0.906,
+      "symbol": "XAUUSD",
+      "timeframe": "30m",
+      "wins": 63
+    }
+  ],
+  "test_index": 1,
+  "timeframe": "30m",
+  "trade_window_tr": {
+    "end": null,
+    "forced_exit_bar": null,
+    "source": "live VPS engine; no time-based exit",
+    "start": null
+  }
+}
